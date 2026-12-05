@@ -1,0 +1,35 @@
+{
+    "feature_count_before_encoding": 14,
+    "numerical_features": [
+        "Customer_Age",
+        "Product_Price",
+        "Order_Quantity",
+        "Discount_Percentage",
+        "Customer_Previous_Returns",
+        "Customer_Total_Orders",
+        "Delivery_Days",
+        "Order_Value",
+        "Previous_Return_Rate",
+        "High_Discount",
+        "Bulk_Order"
+    ],
+    "categorical_features": [
+        "Product_Category",
+        "Payment_Method",
+        "Shopping_Condition"
+    ],
+    "engineered_features": [
+        "Order_Value",
+        "Previous_Return_Rate",
+        "High_Discount",
+        "Bulk_Order"
+    ],
+    "target": "Return",
+    "preprocessing": [
+        "Median imputation",
+        "Standard scaling",
+        "Most frequent categorical imputation",
+        "One-hot encoding"
+    ],
+    "feature_reuse": true
+}

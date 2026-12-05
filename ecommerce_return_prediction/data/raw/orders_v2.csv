@@ -1,0 +1,151 @@
+Order_ID,Customer_Age,Product_Category,Product_Price,Order_Quantity,Discount_Percentage,Customer_Previous_Returns,Customer_Total_Orders,Payment_Method,Delivery_Days,Shopping_Condition,Return
+ORD00301,29,Sports,9804.29,4,40,5,19,Credit Card,3,Festival,1
+ORD00302,56,Fashion,7381.01,4,30,0,6,Net Banking,1,Festival,0
+ORD00303,25,Fashion,4740.62,2,15,3,17,Debit Card,8,Festival,0
+ORD00304,39,Beauty,19320.08,1,5,3,15,UPI,8,Festival,1
+ORD00305,31,Fashion,4844.49,5,50,2,12,UPI,2,Festival,1
+ORD00306,32,Beauty,17102.64,2,30,0,6,Credit Card,8,Festival,0
+ORD00307,43,Fashion,10966.82,3,40,1,7,UPI,5,Festival,0
+ORD00308,52,Fashion,1936.58,5,50,5,25,COD,10,Festival,0
+ORD00309,56,Electronics,7889.27,4,30,0,5,UPI,9,Festival,1
+ORD00310,65,Fashion,11318.03,4,15,4,14,UPI,2,Festival,0
+ORD00311,57,Sports,4082.71,5,50,0,3,UPI,3,Festival,1
+ORD00312,35,Electronics,8410.21,3,15,0,8,Debit Card,8,Festival,1
+ORD00313,60,Home,16046.84,2,30,4,28,Credit Card,1,Festival,1
+ORD00314,48,Home,17343.68,1,30,0,2,UPI,10,Festival,1
+ORD00315,59,Home,2654.58,3,30,4,30,UPI,2,Festival,0
+ORD00316,33,Beauty,4314.01,3,30,6,18,Debit Card,5,Festival,0
+ORD00317,47,Fashion,14473.15,1,50,0,1,UPI,9,Festival,1
+ORD00318,42,Fashion,3664.69,4,30,5,28,Credit Card,2,Festival,0
+ORD00319,58,Electronics,13728.08,1,40,3,12,UPI,8,Festival,1
+ORD00320,39,Home,23962.24,4,20,9,25,Credit Card,8,Festival,1
+ORD00321,65,Fashion,16996.06,4,50,10,21,UPI,3,Festival,0
+ORD00322,54,Beauty,9055.58,5,50,6,26,Credit Card,1,Festival,1
+ORD00323,18,Fashion,17417.05,1,20,0,10,Debit Card,8,Festival,1
+ORD00324,29,Electronics,2081.5,1,20,1,15,Net Banking,8,Festival,0
+ORD00325,21,Fashion,13732.98,2,40,6,30,Credit Card,2,Festival,0
+ORD00326,43,Electronics,22078.31,5,40,1,8,UPI,3,Festival,1
+ORD00327,55,Electronics,6740.54,5,30,4,6,Credit Card,1,Festival,0
+ORD00328,18,Fashion,26838.32,2,20,1,25,COD,10,Festival,0
+ORD00329,57,Fashion,19658.0,2,20,6,29,COD,1,Festival,1
+ORD00330,56,Sports,1240.13,5,10,9,28,UPI,7,Festival,1
+ORD00331,28,Electronics,24088.69,4,30,9,27,Credit Card,8,Festival,0
+ORD00332,35,Fashion,9485.43,5,10,1,5,COD,1,Festival,0
+ORD00333,65,Electronics,20665.26,4,15,2,22,Net Banking,10,Festival,0
+ORD00334,39,Fashion,27683.37,2,30,6,23,UPI,3,Festival,0
+ORD00335,54,Electronics,18453.18,1,5,3,12,Credit Card,8,Festival,0
+ORD00336,30,Electronics,6913.03,2,40,9,27,UPI,5,Festival,0
+ORD00337,55,Electronics,15684.27,1,10,0,4,Net Banking,1,Festival,0
+ORD00338,26,Electronics,29346.04,4,30,4,17,UPI,3,Festival,0
+ORD00339,31,Home,13926.71,3,30,5,29,UPI,1,Festival,0
+ORD00340,28,Fashion,1998.36,3,15,1,18,Debit Card,3,Festival,0
+ORD00341,59,Sports,25740.9,2,50,6,26,Credit Card,2,Festival,1
+ORD00342,39,Beauty,27683.85,3,20,2,12,Credit Card,1,Festival,1
+ORD00343,57,Beauty,4839.3,2,30,4,13,UPI,8,Festival,0
+ORD00344,60,Home,3714.4,2,40,10,29,Debit Card,1,Festival,0
+ORD00345,45,Fashion,17260.13,3,30,4,11,Credit Card,5,Festival,1
+ORD00346,49,Fashion,19717.2,3,20,0,19,UPI,2,Festival,0
+ORD00347,31,Home,24102.53,1,10,4,17,UPI,5,Festival,1
+ORD00348,36,Sports,17786.49,3,50,3,19,UPI,3,Festival,1
+ORD00349,62,Fashion,1720.86,1,30,4,16,Credit Card,9,Festival,1
+ORD00350,25,Fashion,15109.78,4,30,3,17,Credit Card,7,Festival,1
+ORD00351,57,Sports,23727.08,1,30,2,12,COD,8,Festival,0
+ORD00352,51,Home,25770.99,2,10,6,15,Credit Card,3,Festival,0
+ORD00353,36,Home,24649.5,3,30,8,21,COD,1,Festival,0
+ORD00354,55,Fashion,10201.59,2,30,0,1,COD,2,Festival,1
+ORD00355,22,Fashion,18613.03,2,30,0,1,Debit Card,3,Festival,0
+ORD00356,57,Fashion,24884.93,1,15,3,6,COD,10,Festival,1
+ORD00357,48,Electronics,26648.47,4,30,0,8,UPI,2,Festival,1
+ORD00358,24,Fashion,10229.67,2,10,1,10,Debit Card,9,Festival,1
+ORD00359,59,Fashion,1617.8,3,20,8,29,UPI,8,Festival,1
+ORD00360,23,Home,18833.64,1,10,2,13,Debit Card,1,Festival,0
+ORD00361,18,Sports,10111.09,3,30,1,27,Net Banking,4,Festival,1
+ORD00362,46,Electronics,6362.15,1,30,3,19,UPI,6,Festival,1
+ORD00363,26,Fashion,8576.24,1,20,0,2,COD,4,Festival,1
+ORD00364,60,Electronics,13753.38,3,10,2,18,Debit Card,9,Festival,0
+ORD00365,18,Home,2584.17,3,20,2,11,Debit Card,10,Festival,0
+ORD00366,52,Electronics,6108.74,2,15,0,26,UPI,10,Festival,1
+ORD00367,55,Fashion,3742.91,1,20,6,19,Credit Card,1,Festival,0
+ORD00368,64,Fashion,18513.71,5,20,0,5,COD,1,Festival,1
+ORD00369,33,Beauty,552.87,1,30,1,12,Net Banking,1,Festival,1
+ORD00370,64,Fashion,7834.44,1,40,4,16,UPI,6,Festival,1
+ORD00371,43,Electronics,4226.55,4,20,8,28,UPI,8,Festival,1
+ORD00372,55,Fashion,2552.31,4,30,1,18,COD,4,Festival,0
+ORD00373,41,Fashion,24672.15,3,30,0,11,UPI,8,Festival,1
+ORD00374,24,Home,3148.53,2,30,1,22,Credit Card,1,Festival,0
+ORD00375,57,Beauty,26021.45,2,20,2,8,Credit Card,8,Festival,0
+ORD00376,37,Sports,8278.82,1,40,2,7,Debit Card,9,Festival,1
+ORD00377,44,Sports,13407.28,3,30,0,1,UPI,1,Festival,0
+ORD00378,51,Sports,11150.56,2,15,4,16,Debit Card,9,Festival,1
+ORD00379,51,Fashion,26164.6,4,30,18,29,Net Banking,6,Festival,1
+ORD00380,54,Fashion,25869.16,1,30,0,5,Net Banking,7,Festival,1
+ORD00381,36,Fashion,13200.36,2,40,1,10,Credit Card,2,Festival,1
+ORD00382,51,Fashion,5653.71,3,20,2,18,Debit Card,2,Festival,1
+ORD00383,21,Fashion,18445.23,2,15,2,28,COD,6,Festival,1
+ORD00384,59,Fashion,21347.85,1,30,2,19,COD,9,Festival,0
+ORD00385,37,Electronics,11415.51,2,30,1,2,Credit Card,7,Festival,1
+ORD00386,59,Sports,7290.59,1,30,7,28,UPI,1,Festival,0
+ORD00387,52,Beauty,28430.57,1,15,2,12,UPI,7,Festival,0
+ORD00388,53,Electronics,16416.21,1,30,5,20,Credit Card,8,Festival,1
+ORD00389,33,Home,8828.71,1,40,1,4,Credit Card,4,Festival,1
+ORD00390,37,Sports,9615.17,3,50,0,4,Net Banking,2,Festival,1
+ORD00391,25,Fashion,21895.71,3,50,2,18,UPI,2,Festival,0
+ORD00392,26,Electronics,19357.89,4,20,3,16,Credit Card,8,Festival,1
+ORD00393,32,Fashion,22700.63,4,40,0,1,Debit Card,8,Festival,0
+ORD00394,38,Fashion,8313.46,5,30,8,21,UPI,5,Festival,0
+ORD00395,26,Home,10845.56,2,50,2,2,COD,1,Festival,1
+ORD00396,27,Electronics,7932.02,4,30,2,21,COD,7,Festival,1
+ORD00397,58,Beauty,13098.31,3,40,9,24,UPI,1,Festival,1
+ORD00398,41,Electronics,20099.33,3,30,2,29,UPI,8,Festival,1
+ORD00399,48,Home,19286.32,1,15,4,20,Debit Card,7,Festival,0
+ORD00400,30,Electronics,8837.43,4,50,5,14,UPI,6,Festival,1
+ORD00401,38,Beauty,17609.93,3,15,4,8,Debit Card,6,Festival,0
+ORD00402,25,Electronics,24708.78,3,20,3,16,COD,6,Festival,1
+ORD00403,19,Home,24079.7,1,10,2,18,UPI,3,Festival,0
+ORD00404,62,Fashion,6707.32,1,5,1,23,COD,2,Festival,1
+ORD00405,46,Fashion,1003.95,3,20,8,21,UPI,3,Festival,1
+ORD00406,43,Fashion,4417.17,4,15,0,7,Debit Card,6,Festival,1
+ORD00407,48,Sports,17875.29,4,30,0,5,Net Banking,3,Festival,0
+ORD00408,55,Fashion,1527.23,1,5,1,16,UPI,5,Festival,0
+ORD00409,26,Beauty,2138.91,4,40,2,7,Net Banking,10,Festival,1
+ORD00410,58,Beauty,25154.34,2,40,6,17,Debit Card,7,Festival,0
+ORD00411,43,Fashion,11601.38,1,50,9,20,Credit Card,8,Festival,1
+ORD00412,46,Beauty,13591.75,3,40,9,29,COD,6,Festival,1
+ORD00413,36,Home,1364.21,4,30,2,25,Net Banking,1,Festival,0
+ORD00414,43,Fashion,5596.61,5,40,2,11,UPI,5,Festival,0
+ORD00415,62,Beauty,1698.79,2,40,1,17,UPI,2,Festival,0
+ORD00416,54,Home,24741.01,3,40,1,3,Debit Card,4,Festival,0
+ORD00417,36,Electronics,6987.56,5,15,3,5,COD,2,Festival,0
+ORD00418,25,Beauty,25124.25,2,50,2,6,COD,8,Festival,0
+ORD00419,35,Fashion,15811.35,1,50,3,8,COD,1,Festival,0
+ORD00420,34,Beauty,24490.26,3,30,6,23,Debit Card,7,Festival,0
+ORD00421,24,Beauty,7612.63,4,30,3,18,UPI,1,Festival,0
+ORD00422,58,Fashion,11191.82,3,30,0,6,COD,3,Festival,1
+ORD00423,53,Electronics,17934.72,2,30,0,1,UPI,2,Festival,0
+ORD00424,56,Fashion,8350.95,1,50,0,9,Credit Card,3,Festival,0
+ORD00425,65,Beauty,8214.15,5,20,1,4,Debit Card,2,Festival,0
+ORD00426,22,Fashion,27455.1,4,20,8,30,UPI,5,Festival,1
+ORD00427,52,Beauty,1130.1,1,20,3,20,UPI,2,Festival,0
+ORD00428,61,Fashion,14692.0,1,30,4,16,UPI,4,Festival,1
+ORD00429,28,Electronics,22258.02,2,5,1,8,Net Banking,10,Festival,0
+ORD00430,30,Beauty,9963.03,3,20,2,8,Debit Card,2,Festival,1
+ORD00431,53,Fashion,27664.85,3,20,0,10,Credit Card,9,Festival,0
+ORD00432,45,Home,13201.07,2,20,3,11,Credit Card,4,Festival,0
+ORD00433,60,Beauty,25663.18,1,30,4,19,UPI,1,Festival,0
+ORD00434,28,Electronics,27762.34,1,15,0,2,Debit Card,10,Festival,0
+ORD00435,46,Home,21104.19,4,40,3,12,UPI,8,Festival,0
+ORD00436,21,Electronics,28859.57,3,20,3,26,UPI,2,Festival,0
+ORD00437,47,Home,15234.19,2,50,3,17,COD,8,Festival,0
+ORD00438,59,Sports,24432.09,4,50,4,7,UPI,3,Festival,1
+ORD00439,46,Electronics,10541.51,4,20,1,3,COD,2,Festival,0
+ORD00440,52,Home,7224.3,2,20,0,5,Debit Card,4,Festival,0
+ORD00441,58,Beauty,6445.58,4,30,0,2,UPI,7,Festival,0
+ORD00442,20,Beauty,10434.22,4,20,4,21,Credit Card,1,Festival,0
+ORD00443,56,Electronics,12263.82,2,10,1,19,Credit Card,10,Festival,0
+ORD00444,54,Fashion,28266.77,1,15,3,18,COD,6,Festival,1
+ORD00445,26,Electronics,15148.5,3,15,9,24,Credit Card,3,Festival,1
+ORD00446,52,Fashion,25687.04,1,20,1,6,UPI,10,Festival,1
+ORD00447,50,Fashion,23160.58,1,40,4,14,Credit Card,2,Festival,0
+ORD00448,61,Beauty,6887.6,1,20,6,13,Credit Card,4,Festival,1
+ORD00449,44,Sports,15019.83,3,5,9,30,Debit Card,3,Festival,1
+ORD00450,63,Fashion,20518.56,1,40,12,26,Credit Card,9,Festival,1

@@ -1,0 +1,301 @@
+Order_ID,Customer_Age,Product_Category,Product_Price,Order_Quantity,Discount_Percentage,Customer_Previous_Returns,Customer_Total_Orders,Payment_Method,Delivery_Days,Shopping_Condition,Return
+ORD00001,60,Fashion,20101.9,2,15,9,27,UPI,5,Regular,1
+ORD00002,40,Fashion,4055.01,1,10,10,24,UPI,3,Regular,0
+ORD00003,65,Fashion,8399.55,1,15,0,7,UPI,7,Regular,0
+ORD00004,54,Home,4331.9,1,10,4,26,Net Banking,1,Regular,0
+ORD00005,49,Beauty,8648.92,3,0,0,3,Debit Card,1,Regular,0
+ORD00006,61,Fashion,20307.15,1,20,0,9,Debit Card,3,Regular,1
+ORD00007,42,Fashion,27327.74,1,15,6,22,UPI,5,Regular,1
+ORD00008,52,Sports,6235.17,2,15,2,10,UPI,4,Regular,0
+ORD00009,31,Electronics,16353.96,1,0,3,22,Debit Card,2,Regular,0
+ORD00010,64,Home,21101.45,1,10,5,27,Credit Card,4,Regular,0
+ORD00011,47,Beauty,28597.09,1,10,1,2,Net Banking,4,Regular,0
+ORD00012,55,Electronics,18379.8,1,20,0,1,COD,6,Regular,0
+ORD00013,40,Electronics,7802.19,1,10,5,29,Credit Card,6,Regular,0
+ORD00014,59,Electronics,18839.25,1,15,0,16,Debit Card,9,Regular,0
+ORD00015,21,Sports,9750.64,1,10,5,16,Net Banking,9,Regular,1
+ORD00016,23,Electronics,29288.63,1,5,1,14,Credit Card,3,Regular,0
+ORD00017,42,Electronics,12110.35,1,10,9,14,Debit Card,10,Regular,1
+ORD00018,53,Electronics,20625.75,2,0,4,21,Net Banking,6,Regular,0
+ORD00019,56,Electronics,892.18,1,15,3,18,UPI,2,Regular,1
+ORD00020,39,Home,12121.83,3,10,0,5,COD,4,Regular,1
+ORD00021,49,Fashion,26278.21,3,15,4,19,UPI,8,Regular,0
+ORD00022,44,Home,18384.78,1,10,1,21,Debit Card,9,Regular,1
+ORD00023,64,Home,13429.5,1,20,0,4,COD,4,Regular,0
+ORD00024,49,Beauty,28090.94,1,15,2,12,Debit Card,2,Regular,0
+ORD00025,38,Electronics,25648.73,3,15,9,24,Credit Card,2,Regular,1
+ORD00026,64,Sports,9802.03,2,5,4,19,Debit Card,2,Regular,0
+ORD00027,23,Home,16427.54,3,10,0,5,UPI,7,Regular,0
+ORD00028,65,Electronics,14796.76,1,0,0,2,UPI,6,Regular,0
+ORD00029,25,Beauty,19039.63,2,5,1,18,UPI,5,Regular,1
+ORD00030,31,Sports,10156.52,1,10,0,14,Credit Card,7,Regular,1
+ORD00031,57,Fashion,7477.31,2,15,11,29,Credit Card,9,Regular,0
+ORD00032,53,Sports,27397.62,1,20,0,16,UPI,8,Regular,0
+ORD00033,64,Home,27731.46,2,5,1,28,COD,2,Regular,0
+ORD00034,53,Home,25331.02,3,10,0,7,Credit Card,6,Regular,0
+ORD00035,48,Sports,29350.49,1,10,8,14,Credit Card,9,Regular,1
+ORD00036,34,Fashion,22400.75,2,5,2,5,Credit Card,8,Regular,1
+ORD00037,18,Beauty,22987.08,1,0,5,18,UPI,4,Regular,1
+ORD00038,23,Fashion,22925.18,2,10,2,6,Debit Card,4,Regular,1
+ORD00039,32,Beauty,14522.11,1,5,3,15,Credit Card,9,Regular,1
+ORD00040,19,Home,13802.28,3,10,1,11,UPI,1,Regular,0
+ORD00041,42,Fashion,7358.74,1,10,2,6,Net Banking,6,Regular,0
+ORD00042,55,Fashion,19415.61,4,15,0,3,COD,2,Regular,0
+ORD00043,64,Fashion,8821.74,3,15,0,16,Debit Card,9,Regular,0
+ORD00044,41,Electronics,7882.69,2,5,12,29,COD,1,Regular,0
+ORD00045,60,Electronics,17661.65,2,15,1,6,Net Banking,1,Regular,0
+ORD00046,65,Fashion,12417.48,2,15,0,13,UPI,4,Regular,0
+ORD00047,59,Electronics,6721.93,3,10,1,7,Debit Card,3,Regular,0
+ORD00048,40,Electronics,24518.47,1,5,2,25,Debit Card,5,Regular,0
+ORD00049,33,Beauty,25844.98,2,10,0,13,UPI,3,Regular,1
+ORD00050,64,Beauty,5197.45,1,0,2,30,UPI,4,Regular,0
+ORD00051,29,Beauty,423.71,2,5,0,8,UPI,6,Regular,0
+ORD00052,37,Fashion,10216.67,1,0,1,3,Debit Card,6,Regular,1
+ORD00053,21,Sports,23965.82,2,15,2,18,COD,10,Regular,0
+ORD00054,56,Home,25207.38,2,10,1,20,COD,5,Regular,0
+ORD00055,49,Electronics,4322.21,1,15,6,30,UPI,6,Regular,1
+ORD00056,22,Electronics,23275.21,1,15,5,27,UPI,7,Regular,0
+ORD00057,28,Beauty,3647.98,2,10,3,27,Credit Card,2,Regular,1
+ORD00058,44,Electronics,11823.87,2,10,5,20,Credit Card,7,Regular,1
+ORD00059,43,Home,29958.56,1,0,1,11,Net Banking,9,Regular,0
+ORD00060,56,Sports,5939.21,2,0,8,13,COD,4,Regular,0
+ORD00061,30,Electronics,4788.11,3,10,0,5,Net Banking,2,Regular,0
+ORD00062,62,Electronics,12799.45,1,10,6,13,COD,4,Regular,1
+ORD00063,39,Sports,18666.12,1,10,7,11,Net Banking,3,Regular,1
+ORD00064,57,Home,28000.44,1,15,1,2,Credit Card,6,Regular,0
+ORD00065,29,Electronics,29428.47,2,10,1,7,UPI,9,Regular,0
+ORD00066,19,Sports,2275.29,1,10,1,17,UPI,6,Regular,0
+ORD00067,20,Sports,4312.33,2,10,2,12,Credit Card,2,Regular,1
+ORD00068,35,Home,23763.99,2,5,6,30,UPI,4,Regular,0
+ORD00069,63,Home,8264.84,1,0,1,15,UPI,7,Regular,0
+ORD00070,20,Fashion,26568.5,3,10,11,29,Net Banking,4,Regular,1
+ORD00071,35,Electronics,19970.91,2,5,10,20,UPI,6,Regular,1
+ORD00072,23,Home,3532.98,1,10,0,2,Net Banking,7,Regular,0
+ORD00073,62,Fashion,25009.37,1,15,3,7,COD,4,Regular,0
+ORD00074,50,Beauty,5455.42,1,5,1,22,Debit Card,7,Regular,0
+ORD00075,54,Beauty,12820.16,1,0,6,17,Debit Card,4,Regular,1
+ORD00076,52,Electronics,16655.11,1,5,1,10,UPI,2,Regular,0
+ORD00077,49,Home,15122.83,3,5,3,16,Debit Card,4,Regular,0
+ORD00078,55,Fashion,20647.65,1,10,18,28,UPI,5,Regular,0
+ORD00079,18,Sports,19650.06,1,10,0,12,Net Banking,1,Regular,0
+ORD00080,59,Fashion,29762.85,2,15,0,2,UPI,9,Regular,1
+ORD00081,53,Home,29982.77,2,10,5,10,UPI,6,Regular,0
+ORD00082,53,Home,15590.49,3,10,2,29,Debit Card,1,Regular,0
+ORD00083,36,Fashion,3036.93,2,15,0,23,Debit Card,9,Regular,1
+ORD00084,56,Beauty,21889.73,1,5,2,26,Credit Card,9,Regular,0
+ORD00085,36,Beauty,29304.59,1,0,4,28,Debit Card,1,Regular,1
+ORD00086,20,Home,9686.13,4,0,0,4,UPI,2,Regular,0
+ORD00087,61,Beauty,13944.02,2,15,3,9,Debit Card,4,Regular,0
+ORD00088,29,Sports,12858.35,4,10,0,2,UPI,6,Regular,1
+ORD00089,22,Fashion,1732.29,1,5,0,1,UPI,8,Regular,0
+ORD00090,47,Home,20233.48,3,10,2,26,UPI,5,Regular,0
+ORD00091,29,Electronics,10729.46,2,5,4,29,UPI,7,Regular,1
+ORD00092,59,Beauty,23666.42,1,10,0,5,UPI,1,Regular,1
+ORD00093,39,Home,24997.18,2,10,6,22,Credit Card,7,Regular,1
+ORD00094,18,Fashion,24672.68,2,10,8,17,UPI,10,Regular,1
+ORD00095,63,Electronics,12616.65,1,5,1,3,UPI,6,Regular,1
+ORD00096,42,Sports,9782.06,1,10,8,28,Credit Card,5,Regular,0
+ORD00097,30,Fashion,22514.86,3,10,0,27,UPI,3,Regular,1
+ORD00098,50,Beauty,24081.41,1,0,6,18,Debit Card,10,Regular,1
+ORD00099,43,Electronics,14839.47,1,0,8,22,Net Banking,1,Regular,1
+ORD00100,19,Sports,26812.32,1,20,4,12,Credit Card,3,Regular,0
+ORD00101,54,Electronics,4488.48,1,20,1,24,Net Banking,2,Regular,0
+ORD00102,37,Electronics,26396.25,3,10,2,14,UPI,9,Regular,0
+ORD00103,51,Sports,3063.64,2,5,9,30,UPI,5,Regular,0
+ORD00104,60,Sports,4775.06,1,20,0,2,Debit Card,10,Regular,0
+ORD00105,47,Fashion,16108.43,4,15,3,6,COD,7,Regular,0
+ORD00106,50,Home,2212.05,3,15,11,30,COD,6,Regular,1
+ORD00107,30,Beauty,1773.65,1,10,1,9,UPI,6,Regular,0
+ORD00108,29,Sports,215.46,3,5,2,10,COD,3,Regular,0
+ORD00109,37,Fashion,13202.24,1,0,0,24,Credit Card,6,Regular,0
+ORD00110,58,Home,23283.79,4,20,3,6,UPI,7,Regular,0
+ORD00111,43,Beauty,1238.18,2,10,5,16,UPI,10,Regular,0
+ORD00112,34,Beauty,19637.28,2,5,0,9,Net Banking,6,Regular,1
+ORD00113,55,Beauty,24729.19,1,5,0,6,UPI,10,Regular,0
+ORD00114,58,Home,5206.43,3,10,11,29,COD,10,Regular,1
+ORD00115,61,Electronics,4576.54,1,5,2,6,Debit Card,6,Regular,0
+ORD00116,32,Sports,25851.87,1,15,0,3,Debit Card,5,Regular,0
+ORD00117,52,Sports,24729.11,1,15,3,21,Debit Card,2,Regular,1
+ORD00118,46,Beauty,16260.46,2,15,8,27,COD,3,Regular,1
+ORD00119,39,Electronics,24612.16,1,10,0,4,UPI,9,Regular,0
+ORD00120,37,Fashion,2964.13,3,10,7,22,UPI,2,Regular,1
+ORD00121,23,Beauty,11955.55,2,10,0,17,Credit Card,4,Regular,0
+ORD00122,31,Electronics,22186.37,1,10,12,25,Credit Card,7,Regular,0
+ORD00123,44,Sports,7872.07,1,0,0,4,UPI,3,Regular,1
+ORD00124,60,Fashion,22619.4,1,10,3,30,UPI,10,Regular,0
+ORD00125,59,Beauty,15224.52,2,0,5,19,UPI,7,Regular,0
+ORD00126,27,Sports,22557.93,3,10,7,26,UPI,1,Regular,0
+ORD00127,50,Fashion,14047.45,1,5,3,11,UPI,3,Regular,0
+ORD00128,22,Fashion,11163.55,3,0,11,29,Net Banking,8,Regular,1
+ORD00129,50,Home,6731.84,1,0,3,19,UPI,9,Regular,0
+ORD00130,34,Home,6409.7,3,10,0,4,Net Banking,10,Regular,1
+ORD00131,39,Fashion,22594.43,3,5,5,28,Net Banking,9,Regular,1
+ORD00132,52,Home,3743.53,2,20,1,24,UPI,1,Regular,1
+ORD00133,38,Sports,2762.27,2,10,1,10,Debit Card,8,Regular,0
+ORD00134,56,Home,5453.48,3,5,1,17,Debit Card,2,Regular,1
+ORD00135,43,Electronics,5425.33,1,10,0,12,Debit Card,1,Regular,0
+ORD00136,65,Fashion,24728.61,1,0,7,17,UPI,7,Regular,0
+ORD00137,48,Fashion,12075.5,1,20,5,29,UPI,5,Regular,0
+ORD00138,32,Electronics,29713.58,1,10,8,27,UPI,7,Regular,1
+ORD00139,55,Electronics,4288.9,2,15,0,7,Debit Card,9,Regular,0
+ORD00140,37,Beauty,19675.49,2,0,3,30,Net Banking,1,Regular,1
+ORD00141,43,Fashion,13572.14,3,10,2,14,Debit Card,6,Regular,0
+ORD00142,24,Sports,11908.96,1,10,0,22,Debit Card,9,Regular,0
+ORD00143,23,Fashion,26277.51,2,20,1,23,Net Banking,5,Regular,0
+ORD00144,45,Electronics,29272.75,1,10,2,15,Debit Card,6,Regular,1
+ORD00145,26,Beauty,26211.2,1,10,3,14,UPI,5,Regular,0
+ORD00146,65,Sports,5930.56,2,5,0,14,COD,10,Regular,0
+ORD00147,59,Fashion,6779.78,4,5,2,26,Credit Card,1,Regular,0
+ORD00148,51,Fashion,19751.0,2,10,6,12,UPI,9,Regular,1
+ORD00149,53,Electronics,8814.69,1,10,0,9,Credit Card,9,Regular,0
+ORD00150,46,Home,22094.81,2,0,0,11,Net Banking,9,Regular,0
+ORD00151,20,Home,17079.34,1,15,0,6,UPI,5,Regular,0
+ORD00152,36,Fashion,16617.08,3,15,3,12,Credit Card,6,Regular,1
+ORD00153,41,Electronics,24890.7,2,0,0,4,UPI,4,Regular,0
+ORD00154,61,Home,21373.88,1,10,1,3,UPI,3,Regular,0
+ORD00155,28,Sports,992.02,1,0,5,22,UPI,9,Regular,0
+ORD00156,41,Beauty,1673.88,1,10,0,3,Debit Card,6,Regular,1
+ORD00157,34,Home,18126.44,4,5,4,18,COD,8,Regular,0
+ORD00158,24,Electronics,14688.52,1,10,2,24,UPI,2,Regular,0
+ORD00159,22,Fashion,7953.5,2,15,4,22,UPI,8,Regular,0
+ORD00160,35,Fashion,12675.95,2,15,0,14,UPI,7,Regular,0
+ORD00161,21,Beauty,22785.73,2,0,5,6,UPI,10,Regular,1
+ORD00162,21,Sports,24833.02,1,20,5,28,Credit Card,2,Regular,1
+ORD00163,34,Sports,16924.45,3,5,7,26,Debit Card,6,Regular,0
+ORD00164,27,Sports,11684.01,1,0,7,19,Debit Card,6,Regular,1
+ORD00165,44,Sports,8266.76,2,10,0,3,Credit Card,6,Regular,0
+ORD00166,18,Sports,15753.17,2,10,2,2,Credit Card,1,Regular,0
+ORD00167,32,Electronics,9579.54,2,15,1,10,UPI,5,Regular,0
+ORD00168,39,Electronics,17010.04,3,15,1,5,UPI,3,Regular,0
+ORD00169,64,Fashion,20364.24,1,5,5,26,Net Banking,7,Regular,0
+ORD00170,48,Home,2169.16,1,20,4,7,COD,3,Regular,0
+ORD00171,60,Electronics,231.81,1,5,2,9,Net Banking,5,Regular,0
+ORD00172,34,Beauty,6525.86,1,10,4,30,Net Banking,7,Regular,0
+ORD00173,39,Home,26856.44,1,5,11,25,Debit Card,1,Regular,0
+ORD00174,38,Home,19459.46,1,20,2,7,Net Banking,8,Regular,0
+ORD00175,60,Electronics,5324.42,1,5,4,12,Credit Card,8,Regular,0
+ORD00176,64,Fashion,26729.87,1,0,5,16,UPI,1,Regular,0
+ORD00177,64,Electronics,14204.69,1,10,0,20,UPI,1,Regular,0
+ORD00178,54,Sports,14387.53,2,20,9,29,UPI,9,Regular,0
+ORD00179,42,Home,28079.15,2,15,17,27,UPI,3,Regular,1
+ORD00180,43,Beauty,1972.7,1,15,2,30,Credit Card,9,Regular,0
+ORD00181,65,Fashion,6612.31,1,15,0,2,Debit Card,5,Regular,1
+ORD00182,31,Fashion,17655.99,1,15,1,8,COD,4,Regular,1
+ORD00183,34,Fashion,6025.5,2,10,3,17,Credit Card,3,Regular,1
+ORD00184,61,Beauty,20449.9,1,5,0,2,UPI,7,Regular,0
+ORD00185,36,Beauty,6579.95,1,15,2,11,Debit Card,2,Regular,0
+ORD00186,29,Fashion,3154.88,1,10,0,5,Credit Card,5,Regular,0
+ORD00187,44,Sports,6368.16,1,10,14,28,UPI,4,Regular,0
+ORD00188,33,Electronics,12797.47,1,0,0,2,UPI,2,Regular,0
+ORD00189,60,Sports,5448.92,2,15,1,5,UPI,4,Regular,0
+ORD00190,61,Electronics,4213.82,2,5,3,6,UPI,6,Regular,1
+ORD00191,32,Fashion,25836.4,2,20,0,5,COD,7,Regular,1
+ORD00192,43,Beauty,9747.84,2,5,0,18,COD,1,Regular,0
+ORD00193,65,Electronics,10950.61,2,0,3,11,Debit Card,9,Regular,1
+ORD00194,53,Fashion,1847.06,1,15,9,28,UPI,9,Regular,0
+ORD00195,28,Fashion,10849.61,2,5,3,8,COD,7,Regular,1
+ORD00196,46,Fashion,8091.25,1,5,5,17,Debit Card,10,Regular,0
+ORD00197,47,Beauty,18392.46,1,10,4,20,UPI,5,Regular,0
+ORD00198,49,Sports,6320.63,2,15,2,19,Debit Card,9,Regular,0
+ORD00199,19,Sports,26673.29,1,5,0,24,Credit Card,8,Regular,0
+ORD00200,32,Fashion,27904.07,1,5,2,7,Credit Card,6,Regular,1
+ORD00201,59,Home,3174.97,2,15,2,16,UPI,2,Regular,1
+ORD00202,29,Fashion,3400.61,3,20,7,25,Credit Card,6,Regular,1
+ORD00203,32,Fashion,3636.73,3,10,4,26,UPI,10,Regular,1
+ORD00204,33,Electronics,18663.16,1,0,6,19,UPI,10,Regular,0
+ORD00205,26,Sports,3834.68,1,0,4,20,UPI,5,Regular,0
+ORD00206,25,Sports,25600.99,2,5,3,26,Net Banking,3,Regular,0
+ORD00207,34,Beauty,22677.29,1,0,1,19,UPI,8,Regular,0
+ORD00208,59,Home,24630.3,3,10,3,29,Credit Card,1,Regular,0
+ORD00209,18,Home,15876.6,1,0,0,4,UPI,2,Regular,0
+ORD00210,31,Home,29900.98,1,10,7,11,COD,6,Regular,0
+ORD00211,20,Home,1516.42,1,10,0,4,Credit Card,10,Regular,0
+ORD00212,44,Fashion,12157.7,3,10,1,3,Net Banking,4,Regular,0
+ORD00213,30,Electronics,9853.31,1,5,1,15,UPI,5,Regular,1
+ORD00214,56,Electronics,28469.64,1,15,0,7,UPI,4,Regular,0
+ORD00215,46,Sports,17390.46,1,15,3,13,Credit Card,5,Regular,0
+ORD00216,55,Home,24224.49,1,15,3,14,UPI,1,Regular,0
+ORD00217,48,Sports,5276.17,1,0,10,19,COD,6,Regular,0
+ORD00218,39,Electronics,29363.3,2,0,12,29,COD,6,Regular,1
+ORD00219,59,Home,15059.46,1,20,10,26,Credit Card,4,Regular,0
+ORD00220,40,Fashion,14911.43,3,10,2,12,Net Banking,3,Regular,0
+ORD00221,63,Fashion,29132.36,3,5,4,10,Credit Card,8,Regular,1
+ORD00222,65,Electronics,11545.82,1,10,2,24,UPI,2,Regular,0
+ORD00223,46,Electronics,12046.25,1,10,3,4,Credit Card,1,Regular,0
+ORD00224,50,Sports,17625.63,2,20,7,17,UPI,1,Regular,0
+ORD00225,30,Fashion,4015.97,1,5,1,13,COD,9,Regular,0
+ORD00226,57,Home,9768.35,1,20,0,6,UPI,4,Regular,0
+ORD00227,50,Home,5957.61,4,0,1,19,UPI,2,Regular,0
+ORD00228,61,Fashion,3277.85,4,10,1,10,Credit Card,9,Regular,1
+ORD00229,30,Home,26011.11,2,10,4,6,UPI,2,Regular,1
+ORD00230,55,Electronics,17762.07,1,0,8,20,UPI,4,Regular,0
+ORD00231,40,Sports,10888.45,2,0,2,6,Debit Card,1,Regular,0
+ORD00232,26,Beauty,12378.35,2,10,1,21,UPI,7,Regular,0
+ORD00233,26,Beauty,13059.27,1,20,1,5,Credit Card,7,Regular,0
+ORD00234,44,Home,19067.85,2,10,0,14,UPI,8,Regular,1
+ORD00235,33,Electronics,27817.73,1,20,0,25,UPI,3,Regular,0
+ORD00236,22,Sports,27996.83,1,15,0,7,UPI,4,Regular,1
+ORD00237,38,Fashion,11866.46,1,10,1,24,COD,10,Regular,1
+ORD00238,49,Electronics,10012.02,1,15,0,22,Net Banking,9,Regular,0
+ORD00239,33,Fashion,13641.19,1,0,1,28,UPI,1,Regular,1
+ORD00240,63,Beauty,17124.44,3,0,2,6,Net Banking,7,Regular,1
+ORD00241,55,Home,13962.17,4,15,2,22,Credit Card,9,Regular,0
+ORD00242,42,Beauty,19830.85,2,15,0,29,Debit Card,6,Regular,0
+ORD00243,62,Beauty,16721.09,3,5,9,23,Debit Card,7,Regular,0
+ORD00244,38,Fashion,9757.32,4,10,2,6,Debit Card,1,Regular,1
+ORD00245,24,Sports,10502.78,1,10,10,25,COD,1,Regular,0
+ORD00246,19,Fashion,11482.07,1,15,1,4,Credit Card,1,Regular,1
+ORD00247,63,Home,3020.27,1,10,10,18,Credit Card,2,Regular,0
+ORD00248,64,Electronics,5148.67,1,10,1,15,UPI,10,Regular,0
+ORD00249,53,Sports,21748.79,2,10,3,16,UPI,7,Regular,0
+ORD00250,22,Fashion,11795.08,1,10,5,16,Debit Card,8,Regular,0
+ORD00251,32,Electronics,6593.26,1,10,0,1,UPI,3,Regular,0
+ORD00252,19,Home,16967.64,1,15,0,16,UPI,10,Regular,1
+ORD00253,20,Electronics,22715.08,1,10,12,29,UPI,2,Regular,0
+ORD00254,29,Electronics,7871.19,3,5,0,14,UPI,10,Regular,1
+ORD00255,45,Home,24838.34,1,5,2,9,Debit Card,1,Regular,0
+ORD00256,21,Fashion,27839.64,1,15,3,30,Debit Card,1,Regular,0
+ORD00257,65,Sports,18002.36,1,15,1,3,Credit Card,1,Regular,0
+ORD00258,39,Fashion,20134.64,1,0,0,15,UPI,8,Regular,0
+ORD00259,30,Beauty,1766.76,2,0,4,16,Credit Card,3,Regular,0
+ORD00260,42,Home,28376.49,1,10,6,15,Credit Card,5,Regular,0
+ORD00261,55,Beauty,11896.05,1,0,5,28,Debit Card,5,Regular,1
+ORD00262,33,Home,27732.23,1,15,2,13,Credit Card,8,Regular,0
+ORD00263,20,Home,17453.53,3,5,8,30,Credit Card,4,Regular,0
+ORD00264,20,Sports,337.64,2,0,0,3,Credit Card,1,Regular,0
+ORD00265,58,Fashion,1348.55,2,20,3,23,Net Banking,4,Regular,1
+ORD00266,23,Electronics,20476.48,2,5,6,18,COD,3,Regular,1
+ORD00267,48,Beauty,16967.51,2,5,1,8,Credit Card,8,Regular,0
+ORD00268,36,Beauty,990.67,1,5,1,7,Credit Card,8,Regular,1
+ORD00269,55,Electronics,22355.11,1,0,2,22,UPI,1,Regular,0
+ORD00270,20,Fashion,25593.93,1,0,2,20,Net Banking,8,Regular,0
+ORD00271,61,Sports,14993.24,1,0,5,19,UPI,1,Regular,1
+ORD00272,51,Beauty,14079.57,3,5,0,2,UPI,7,Regular,0
+ORD00273,39,Sports,363.1,1,0,5,18,Net Banking,4,Regular,1
+ORD00274,27,Home,23642.16,2,10,1,30,Debit Card,4,Regular,0
+ORD00275,64,Beauty,10055.34,3,10,0,1,UPI,5,Regular,0
+ORD00276,32,Fashion,26387.16,1,10,3,15,UPI,4,Regular,1
+ORD00277,41,Sports,11317.21,3,5,1,15,UPI,8,Regular,0
+ORD00278,36,Fashion,17039.32,2,10,0,27,Credit Card,10,Regular,1
+ORD00279,29,Beauty,8256.19,3,15,3,9,UPI,9,Regular,0
+ORD00280,37,Fashion,4985.53,1,15,2,15,Net Banking,5,Regular,0
+ORD00281,25,Home,23292.26,1,0,5,22,Net Banking,6,Regular,0
+ORD00282,18,Beauty,14998.4,1,5,1,2,Credit Card,5,Regular,0
+ORD00283,31,Home,16187.34,1,5,5,25,Debit Card,8,Regular,0
+ORD00284,23,Sports,28969.4,1,5,7,25,UPI,6,Regular,0
+ORD00285,37,Fashion,28914.68,3,10,3,22,UPI,5,Regular,1
+ORD00286,59,Home,25698.14,2,10,3,20,Debit Card,5,Regular,1
+ORD00287,25,Fashion,5790.76,1,0,2,23,UPI,4,Regular,0
+ORD00288,18,Fashion,17909.33,1,10,4,24,UPI,6,Regular,1
+ORD00289,23,Fashion,26368.79,1,10,2,28,UPI,7,Regular,0
+ORD00290,42,Electronics,11359.03,1,0,1,13,UPI,5,Regular,0
+ORD00291,31,Electronics,3212.96,3,15,4,14,Credit Card,9,Regular,0
+ORD00292,41,Beauty,24366.69,1,0,2,20,Debit Card,9,Regular,0
+ORD00293,19,Beauty,14556.55,1,20,1,6,COD,5,Regular,0
+ORD00294,33,Beauty,17018.9,2,0,5,26,Debit Card,10,Regular,0
+ORD00295,37,Electronics,29467.9,1,15,2,24,COD,2,Regular,0
+ORD00296,38,Fashion,18294.9,1,20,14,19,Credit Card,10,Regular,0
+ORD00297,44,Electronics,12864.39,2,20,2,10,COD,3,Regular,0
+ORD00298,55,Beauty,11225.53,2,15,1,11,Credit Card,6,Regular,0
+ORD00299,40,Sports,12645.05,4,15,2,14,UPI,3,Regular,0
+ORD00300,58,Fashion,3728.29,2,10,6,20,Net Banking,5,Regular,0

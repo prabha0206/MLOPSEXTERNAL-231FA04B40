@@ -1,0 +1,24 @@
+{
+    "V1": {
+        "records": 300,
+        "condition": "Regular shopping",
+        "description": "Initial dataset with regular shopping patterns."
+    },
+    "V2": {
+        "new_records": 150,
+        "total_records": 450,
+        "condition": "Festival shopping",
+        "changes": [
+            "Higher discount percentages",
+            "Increased order quantities",
+            "Changed product category distribution",
+            "Different customer and return behavior"
+        ]
+    },
+    "Heldout_Test": {
+        "records": 100,
+        "regular_records": 50,
+        "festival_records": 50,
+        "usage": "Evaluation only; excluded from model fitting and tuning."
+    }
+}
